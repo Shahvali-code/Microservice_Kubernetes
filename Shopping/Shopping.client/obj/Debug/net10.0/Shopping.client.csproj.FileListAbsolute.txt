@@ -31,7 +31,6 @@ C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\scopedcss\bundle\Shopping.client.styles.css
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\scopedcss\projectbundle\Shopping.client.bundle.scp.css
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\aam0kh7scp-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\d0950rodbx-{0}-yu5z7578uc-yu5z7578uc.gz
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\to9z47y0fr-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\ogo19ux84o-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\mfs5kzquxn-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -110,3 +109,4 @@ C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\Shopping.client.genruntimeconfig.cache
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\ref\Shopping.client.dll
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\Shopping.2BB506FE.Up2Date
+C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\d0950rodbx-{0}-wfsfnpw71a-wfsfnpw71a.gz
