@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Shopping.client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fba66dc03c0f0fc3251ac2d3599a17c9e3f72c7d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+96704afe32415c203858b334730615da523ed1bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("Shopping.client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Shopping.client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
