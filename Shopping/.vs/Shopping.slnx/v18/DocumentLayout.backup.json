@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Shahvali Shaikh\\source\\repos\\Microservice_Kubernetes\\Shopping\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|c:\\users\\shahvali shaikh\\source\\repos\\microservice_kubernetes\\shopping\\shopping.client\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|solutionrelative:shopping.client\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|c:\\users\\shahvali shaikh\\source\\repos\\microservice_kubernetes\\shopping\\shopping.client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|solutionrelative:shopping.client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|c:\\users\\shahvali shaikh\\source\\repos\\microservice_kubernetes\\shopping\\shopping.client\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|solutionrelative:shopping.client\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F360A90D-0FBC-2EE8-82D6-B52160ED299E}|Shopping.client\\Shopping.client.csproj|c:\\users\\shahvali shaikh\\source\\repos\\microservice_kubernetes\\shopping\\shopping.client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,13 +38,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Dockerfile",
               "DocumentMoniker": "C:\\Users\\Shahvali Shaikh\\source\\repos\\Microservice_Kubernetes\\Shopping\\Shopping.client\\Dockerfile",
               "RelativeDocumentMoniker": "Shopping.client\\Dockerfile",
               "ToolTip": "C:\\Users\\Shahvali Shaikh\\source\\repos\\Microservice_Kubernetes\\Shopping\\Shopping.client\\Dockerfile",
               "RelativeToolTip": "Shopping.client\\Dockerfile",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-02T20:58:02.239Z",
               "EditorCaption": "",
@@ -52,15 +52,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Shahvali Shaikh\\source\\repos\\Microservice_Kubernetes\\Shopping\\Shopping.client\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Shopping.client\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\Shahvali Shaikh\\source\\repos\\Microservice_Kubernetes\\Shopping\\Shopping.client\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "Shopping.client\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-01T09:17:32.065Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
