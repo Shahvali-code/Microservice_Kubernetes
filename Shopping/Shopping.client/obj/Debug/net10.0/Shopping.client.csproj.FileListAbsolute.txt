@@ -109,4 +109,4 @@ C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\Shopping.client.genruntimeconfig.cache
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\ref\Shopping.client.dll
 C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\Shopping.2BB506FE.Up2Date
-C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\d0950rodbx-{0}-yyxn5mzg7k-yyxn5mzg7k.gz
+C:\Users\Shahvali Shaikh\source\repos\Microservice_Kubernetes\Shopping\Shopping.client\obj\Debug\net10.0\compressed\d0950rodbx-{0}-hqw47qd6fz-hqw47qd6fz.gz
